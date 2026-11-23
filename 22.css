@@ -1,0 +1,175 @@
+/*
+
+CSS PRIORITY ORDER:
+1.Highest Priority: Inline CSS
+2.Middle Priority: Internal CSS
+3.Lowest Priority: External CSS (this file)
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue; /* Named color */
+    margin: 0;
+    padding: 0;
+    color: lightblue; /* Hex color */
+}
+
+/* 
+   HEADER STYLES
+   */
+
+/* ID Selector */
+#header {
+    background: linear-gradient(to right, navy, steelblue);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Text Shadow */
+#header h1 {
+    text-shadow: 3px 3px 5px black;
+}
+
+/* 
+   NAVIGATION STYLES
+    */
+
+body {
+    background-color: rgb(40, 40, 40); 
+}
+
+/* Descendant Selector */
+nav ul {
+    list-style: none; 
+    margin: 0;
+    padding: 10px;
+}
+
+/* Descendant Selector */
+nav ul li {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+/* Descendant Selector */
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+
+/* Hover Pseudo-class */
+nav ul li a:hover {
+    background-color: orange;
+    color: black;
+    border-radius: 5px;
+}
+
+/* 
+   HERO SECTION WITH BACKGROUND IMAGE
+    */
+
+.hero {
+    background-image: url("images/banner.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+/* 
+   CONTENT SECTION
+    */
+
+/* Class Selector */
+.content {
+    background-color: rgba(255, 255, 255, 0.8); 
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px gray;
+}
+
+/* 
+   HEADINGS
+   */
+
+/* Grouped Selector */
+h1, h2, h3 {
+    color: hsl(210, 100%, 30%); /* HSL color */
+}
+
+/* 
+   IMAGE STYLES
+    */
+
+img {
+    border: 3px solid #0066cc; /* Solid border */
+    padding: 5px;
+}
+
+/* Circular image */
+.profile-pic {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+
+/* 
+   FORM STYLES
+    */
+
+input,
+textarea,
+select {
+    border: 2px dashed green; /* Different border style */
+    padding: 8px;
+    border-radius: 8px;
+}
+
+/* 
+   ORDERED LIST
+    */
+
+ol {
+    list-style-type: upper-roman;
+}
+
+/* 
+   TABLE STYLES
+  */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 2px solid black;
+
+}
+
+th {
+    background-color: green;
+    color: lightblue;
+}
+
+/* Stripe rows */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* 
+   FOOTER STYLES
+    */
+
+footer {
+    background-color: hsl(120, 30%, 25%);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
